@@ -146,6 +146,64 @@ footer {
 text-align:center;color:var(--muted);padding:30px;
 border-top:1px solid #26314c
 }
+
+.internships {
+    padding: 40px 20px;
+    text-align: center;
+    color: inherit;
+    background: transparent;
+}
+
+.internships h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: inherit;
+}
+
+.internship-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.internship-box {
+    width: 300px;
+    padding: 25px;
+    border: 1px solid currentColor;
+    border-radius: 12px;
+    background: transparent;
+    color: inherit;
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.internship-box:hover {
+    transform: translateY(-5px);
+}
+
+.internship-box h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: inherit;
+}
+
+.internship-box h4 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: inherit;
+}
+
+.internship-box span {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 5px;
+    color: inherit;
+}
+
+
 @media(max-width:700px) {
 .hero {grid-template-columns:1fr;padding:32px 8px;text-align:center}
 .avatar {height:180px;width:180px;font-size:65px}
@@ -153,6 +211,15 @@ border-top:1px solid #26314c
 nav {justify-content:center}
 nav a {margin:0 8px}
 .hero p {margin:auto}
+.internship-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .internship-box {
+        width: 100%;
+        max-width: 350px;
+    }
 }
 </style>
 </head>
@@ -260,7 +327,27 @@ target="_blank" rel="noopener">UI Repository ↗</a>
 </div>
 
 </div>
+<!-- Internship Section -->
+<section id="internships" class="internships">
+    <h2>Internship Experience</h2>
+
+    <div class="internship-wrapper">
+
+        <div class="internship-box">
+            <h3>Arohi Info</h3>
+            <h4>.NET Developer Intern</h4>
+            <span>6 Months</span>
+        </div>
+
+        <div class="internship-box">
+            <h3>G Soft Solution</h3>
+            <h4>Java Full Stack Developer Intern</h4>
+            <span>9 Months</span>
+        </div>
+
+    </div>
 </section>
+
 
 <section id="education">
 <h2 class="section-title">Education</h2>
