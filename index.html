@@ -86,6 +86,48 @@ border:1px solid #273250;border-radius:18px;padding:23px
 }
 .card h3 {margin-top:0}
 .card p {color:var(--muted)}
+.certificate-card {
+    background: linear-gradient(180deg,#151e36,#10182c);
+    border: 1px solid #273250;
+    border-radius: 18px;
+    padding: 23px;
+    transition: 0.3s;
+}
+
+.certificate-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+    box-shadow: 0 8px 25px #8b7bff22;
+}
+
+.certificate-card h3 {
+    margin-top: 0;
+    color: var(--text);
+}
+
+.certificate-card p {
+    color: var(--muted);
+}
+
+.certificate-btn {
+    display: inline-block;
+    padding: 9px 15px;
+    background: var(--accent);
+    color: #0b1020;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+.certificate-btn:hover {
+    background: var(--accent2);
+}
+
+.certificate-status {
+    color: var(--accent2);
+    font-size: 13px;
+}
 .chips {display:flex;flex-wrap:wrap;gap:10px}
 .chip {
 background:#1d2845;border:1px solid #354364;
@@ -243,19 +285,46 @@ target="_blank" rel="noopener">UI Repository ↗</a>
 </div>
 </section>
 
+
 <section id="certificates">
-<h2 class="section-title">Courses &amp; Certificates</h2>
-<p class="sub">Courses and learning</p>
-<div class="card">
-<ul>
-<li>Java Full Stack Development</li>
-<li>Java Programming</li>
-<li>C &amp; C++</li>
-<li>AWS / Cloud learning</li>
-<li>Web Development</li>
-</ul>
-</div>
+    <h2 class="section-title">My Certificates 🏆</h2>
+    <p class="sub">Certifications and professional learning</p>
+
+    <div class="grid">
+
+        <div class="certificate-card">
+            <h3>🏅 AWS / Cloud Certificate</h3>
+            <p>Cloud Computing and AWS Learning</p>
+            <a class="certificate-btn"
+               href="https://lnkd.in/p/drtUtMeE"
+               target="_blank" rel="noopener">
+               View Certificate ↗
+            </a>
+        </div>
+ 
+        <div class="certificate-card">
+            <h3>☕ Java Full Stack Development</h3>
+            <p>Java Full Stack Development Course</p>
+            <span class="certificate-status">Certificate link coming soon</span>
+        </div>
+
+        <div class="certificate-card">
+            <h3> C++ Programming</h3>
+            <p>Programming Fundamentals</p>
+            <span class="certificate-status"><a   class="certificate-btn" href="https://drive.google.com/file/d/1a_ZU5IJLyhACNO4PQQOVnJnl7z56SPEN/view?usp=sharing">View Certificate ↗</a></span>
+        </div>
+
+        <div class="certificate-card">
+            <h3>⚙️C Programming</h3>
+            <p>Programming Fundamentals</p>
+            <span class="certificate-status"><a class="certificate-btn" href="https://drive.google.com/file/d/19_BJpVdEXunz7e-h_kBTgOuT2A3er2Q4/view?usp=sharing">View Certificate ↗</a></span>
+        </div>
+
+        
+
+    </div>
 </section>
+
 
 <section id="contact" class="contact">
 <h2 class="section-title">Let's Connect</h2>
